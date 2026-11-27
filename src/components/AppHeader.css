@@ -1,0 +1,259 @@
+.hdr {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  border-bottom: 1px solid #e2e8f0;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+}
+
+.hdr-inner {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 10px clamp(16px, 4vw, 40px);
+}
+
+.hdr-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #0f172a;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.hdr-mark {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #16a34a, #4ade80);
+  box-shadow: 0 6px 16px rgba(22, 163, 74, 0.35);
+  font-size: 1rem;
+}
+
+.hdr-3d {
+  color: #16a34a;
+}
+
+.hdr-nav {
+  display: flex;
+  gap: 4px;
+  margin-left: 12px;
+  flex: 1;
+}
+
+.hdr-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  color: #475569;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hdr-link:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.hdr-link.is-active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.hdr-count {
+  min-width: 20px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #16a34a;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.hdr-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.hdr-cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px 9px 14px;
+  border: none;
+  border-radius: 12px;
+  background: #0f172a;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hdr-cart:hover,
+.hdr-cart.is-open {
+  background: #16a34a;
+}
+
+.hdr-badge {
+  min-width: 24px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #22c55e;
+  color: #052e16;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.hdr-badge.is-empty {
+  background: rgba(255, 255, 255, 0.22);
+  color: #e2e8f0;
+}
+
+.hdr-menu {
+  display: none;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  background: #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 12px;
+  z-index: 100;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #0f172a;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+@media (max-width: 760px) {
+  .hdr-menu {
+    display: inline-grid;
+    place-items: center;
+  }
+  .hdr-cart-label {
+    display: none;
+  }
+  .hdr-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0;
+    padding: 10px clamp(16px, 4vw, 40px) 14px;
+    border-bottom: 1px solid #e2e8f0;
+    background: #fff;
+    box-shadow: 0 16px 30px rgba(15, 23, 42, 0.12);
+  }
+  .hdr-nav.is-open {
+    display: flex;
+  }
+  .hdr-link {
+    padding: 12px 14px;
+    border-radius: 12px;
+  }
+}
+
+/* Brand refresh (Phase 6): forest-green bar to match the landing page */
+.hdr {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(8, 23, 15, 0.94);
+}
+
+.hdr-brand {
+  color: #fff;
+}
+
+.hdr-3d {
+  color: #6ee7a0;
+}
+
+.hdr-link {
+  color: #cfe6d8;
+}
+
+.hdr-link:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: #fff;
+}
+
+.hdr-link.is-active {
+  background: rgba(110, 231, 160, 0.16);
+  color: #a7f3c6;
+}
+
+.hdr-count {
+  background: #6ee7a0;
+  color: #052e16;
+}
+
+.hdr-cart {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.hdr-cart:hover,
+.hdr-cart.is-open {
+  background: #15803d;
+}
+
+.hdr-menu {
+  border-color: rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
+}
+
+@media (max-width: 760px) {
+  .hdr-nav {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background: #08170f;
+    box-shadow: 0 16px 30px rgba(0, 0, 0, 0.35);
+  }
+}
+
+.hdr-link-auth {
+  display: none;
+  border: none;
+  background: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+@media (max-width: 420px) {
+  .hdr-link-auth {
+    display: block;
+  }
+  .hdr-brand span:last-child {
+    font-size: 1rem;
+  }
+}
