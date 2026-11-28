@@ -19,11 +19,11 @@
   overflow: hidden;
   min-height: min(100vh, 900px);
   padding-bottom: clamp(36px, 6vw, 72px);
-  color: #eaf5ee;
+  color: #eef7f1;
   background:
-    radial-gradient(1200px 700px at 78% 40%, #14583a 0%, transparent 60%),
-    radial-gradient(900px 600px at 8% 0%, #0f4a31 0%, transparent 55%),
-    linear-gradient(180deg, #0a2418 0%, #08170f 100%);
+    radial-gradient(1200px 700px at 78% 38%, #1a6a48 0%, transparent 62%),
+    radial-gradient(900px 600px at 8% 0%, #176143 0%, transparent 58%),
+    linear-gradient(180deg, #123726 0%, #0b2418 100%);
 }
 
 /* slow-moving light, purely decorative (transform only, so it costs almost nothing) */
@@ -41,15 +41,15 @@
 .lp-glow-a {
   top: -30vmax;
   right: -20vmax;
-  background: radial-gradient(closest-side, rgba(110, 231, 160, 0.22), transparent);
-  animation: lp-drift-a 22s ease-in-out infinite alternate;
+  background: radial-gradient(closest-side, rgba(138, 232, 177, 0.18), transparent);
+  animation: lp-drift-a 26s ease-in-out infinite alternate;
 }
 
 .lp-glow-b {
   bottom: -40vmax;
   left: -25vmax;
-  background: radial-gradient(closest-side, rgba(245, 185, 66, 0.13), transparent);
-  animation: lp-drift-b 26s ease-in-out infinite alternate;
+  background: radial-gradient(closest-side, rgba(245, 185, 66, 0.11), transparent);
+  animation: lp-drift-b 30s ease-in-out infinite alternate;
 }
 
 @keyframes lp-drift-a {
@@ -65,9 +65,9 @@
   position: absolute;
   z-index: 3;
   width: clamp(58px, 7vw, 104px);
-  filter: drop-shadow(0 18px 18px rgba(0, 0, 0, 0.4));
+  filter: drop-shadow(0 14px 16px rgba(0, 0, 0, 0.32));
   pointer-events: none;
-  animation: lp-bob 7s ease-in-out infinite alternate;
+  animation: lp-bob 8s ease-in-out infinite alternate;
 }
 
 .lp-float svg {
@@ -224,10 +224,10 @@
   margin: 22px 0 20px;
   color: #fff;
   font-family: var(--font-display);
-  font-size: clamp(2.6rem, 5.3vw, 4.4rem);
+  font-size: clamp(2.6rem, 5.1vw, 4.25rem);
   font-weight: 400;
-  line-height: 1.02;
-  letter-spacing: -0.02em;
+  line-height: 1.04;
+  letter-spacing: -0.015em;
 }
 
 .lp-copy h1 em {
@@ -238,9 +238,9 @@
 .lp-lede {
   max-width: 30em;
   margin: 0 0 30px;
-  color: #bcd6c6;
+  color: #c7dcd0;
   font-size: clamp(1.02rem, 1.5vw, 1.2rem);
-  line-height: 1.6;
+  line-height: 1.58;
 }
 
 .lp-actions {
@@ -333,7 +333,7 @@
   margin: 30px 0 0;
   padding: 0;
   list-style: none;
-  color: #9fbfae;
+  color: #b1cbb9;
   font-size: 0.9rem;
 }
 
